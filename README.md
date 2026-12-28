@@ -1,0 +1,21 @@
+# Hybrid IT Lab
+
+A simulated IT environment for Pinecrest Supply, a fictional 10-person company. It connects an on-site Windows domain to Microsoft's cloud tools, then supports it through a ticketing system.
+
+## Status
+- [ ] Phase 1: Windows Server 2025 domain controller and Windows 11 client
+- [ ] Phase 2: Users, groups, shared drive and Group Policy
+- [ ] Phase 3: Microsoft Entra ID sync and MFA
+- [ ] Phase 4: Intune device management
+- [ ] Phase 5: osTicket and support tickets
+- [ ] Phase 6: PowerShell 7 user setup script
+
+## Planned environment
+| Machine | OS | Role |
+| --- | --- | --- |
+| DC01 | Windows Server 2025 | Active Directory, DNS |
+| PC01 | Windows 11 Enterprise | Employee PC |
+| TICKET01 | Ubuntu Server | osTicket |
+
+## Build log
+- [Night 1: Planning and setup](docs/night-01.md)
