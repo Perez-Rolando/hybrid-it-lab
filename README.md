@@ -19,3 +19,4 @@ A simulated IT environment for Pinecrest Supply, a fictional 10-person company. 
 
 ## Build log
 - [Night 1: Planning and setup](docs/night-01.md)
+- [Night 2: Building DC01](docs/night-02.md)
