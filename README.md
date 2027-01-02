@@ -5,7 +5,7 @@ A simulated IT environment for Pinecrest Supply, a fictional 10-person company. 
 ## Status
 - [x] Phase 1: Windows Server 2025 domain controller and Windows 11 client
 - [x] Phase 2: Users, groups, shared drive and Group Policy
-- [ ] Phase 3: Microsoft Entra ID sync and MFA
+- [x] Phase 3: Microsoft Entra ID sync and MFA
 - [ ] Phase 4: Intune device management
 - [ ] Phase 5: osTicket and support tickets
 - [ ] Phase 6: PowerShell 7 user setup script
@@ -23,3 +23,4 @@ A simulated IT environment for Pinecrest Supply, a fictional 10-person company. 
 - [Night 3: Building PC01](docs/night-03.md)
 - [Night 3, Part 2: Users, groups and shared drive](docs/night-03-part-2.md)
 - [Night 4: Group Policy and first ticket](docs/night-04.md)
+- [Night 5: Microsoft Entra ID](docs/night-05.md)
